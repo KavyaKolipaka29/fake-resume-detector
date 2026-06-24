@@ -1,0 +1,8 @@
+streamlit
+pdfminer.six
+PyMuPDF
+selenium
+python-dotenv
+langchain-core
+langchain-groq
+rapidfuzz
